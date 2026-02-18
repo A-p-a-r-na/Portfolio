@@ -17,9 +17,11 @@ export default function Home() {
               Hello I'm <br />{" "}
               <span className="text-accent-strong">Aparna G</span>
             </h1>
-            <p className="max-w-[500px] mb-9 text-white/80">
-              I excel at crafting elegant digital experiences and I am proficent
-              in various programming languages and technologies.
+            <p className="max-w-[500px] mb-9 mt-2 text-white/80">
+              Full Stack Developer at Dbiz.ai crafting scalable web solutions
+              using Ruby on Rails, ReactJS, NextJS, and NodeJS. Passionate about
+              clean architecture, performance-driven development, and continuous
+              learning.
             </p>
             <div className="flex flex-col xl:flex-row items-center gap-8">
               <Button
@@ -43,7 +45,8 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <Stats />
+      {/* To Do : enable this in the future */}
+      {/* <Stats />  */} 
     </section>
   );
 }
